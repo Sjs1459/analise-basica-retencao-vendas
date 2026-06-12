@@ -1,4 +1,4 @@
-# Análise de Retenção de Clientes e Margem de Lucro
+# Análise de Retenção de Clientes e Média de Vendas por Categoria
 
 ## 📌 Sobre o Projeto
 Este é um estudo prático de Análise de Dados focado em compreender o comportamento de compra dos clientes e a saúde financeira das vendas. O objetivo principal foi extrair dados brutos, transformá-los em informações úteis e criar visualizações que facilitem a tomada de decisão.
